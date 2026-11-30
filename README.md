@@ -1,11 +1,44 @@
-<img width="686" height="790" alt="2026-04-28 11_06_20-_ Martendo32_Housingb_IPS - FreeCAD 1 1 1_C" src="https://github.com/user-attachments/assets/05832290-6849-43ae-b30b-6e4d400ad0d0" />
+# Martendo32
 
-
-assets/65467d34-9345-4316-92dd-8e191f508759" />
 Kicad files for Martendo32.
-An ESP32-P4 based Retro Game console
+An ESP32-P4 based Retro Game console.
 
-<img width="1712" height="1040" alt="Martendo32Top" src="https://github.com/user-attachments/assets/d01d5567-07c9-44dd-b7b0-bcfee189763f" />
+## Specifications
 
+- **Microcontrollers:** 3 modules / 7 CPU cores
+  - **ESP32-P4** (Waveshare WT0132P4-A1-N16R32) — dual-core 32-bit RISC-V HP @ 400 MHz + single-core LP @ 40 MHz; 16 MB NOR flash, 32 MB PSRAM, 768 KB HP L2MEM, 32 KB LP SRAM; JPEG/ISP/PPA, H.264 encoder, MIPI-DSI/CSI, USB 2.0 HS.
+  - **ESP32-WROOM-32** — dual-core Xtensa LX6 @ 240 MHz, 520 KB SRAM, 4 MB flash; 802.11 b/g/n Wi-Fi and Bluetooth Classic/BLE (wireless interface).
+  - **Waveshare RP2350-Tiny** — dual-core Arm Cortex-M33 (or RISC-V Hazard3) @ 150 MHz, 520 KB SRAM (HDMI interface).
+- **Display:** 2.8" ILI9341 TFT, 18-pin connector (SPI).
+- **Video out:** HDMI via RP2350 and mini-HDMI connector.
+- **Audio:** I2S audio with NS4168 2.5 W class-D mono amplifier and switched 3.5 mm jack.
+- **Storage:** microSD (TF-01A) socket.
+- **Controls:** 2 analog thumbsticks (Adafruit 2765), 12 buttons, volume wheel, boot/reset/pair switches.
+- **Power:** USB-C input, TP4056 Li-ion charger, TPS61040 boost, AP2112K-3.3 LDO, battery connector.
+- **PCB:** 2 copper layers; 52 BOM line items / 141 components (production BOM).
 
-<img width="1712" height="1040" alt="Martendo32BOT" src="https://github.com/user-attachments/assets/82f0eb52-9099-4d54-a606-ee53dc573b75" />
+![Martendo Black complete render](DOCS/Martendo_Black_complet_render.png)
+
+![Martendo32 Black Edition CAD](DOCS/Martendo32_BlackEdition_CAD.png)
+
+![Martendo32 Black Edition CAD transparent](DOCS/Martendo32_BlackEdition_CAD_transparent.png)
+
+![Martendo32 rendering TOP](DOCS/Martendo32_rendering_TOP.png)
+
+![Martendo32 rendering BOT](DOCS/Martendo32_rendering_BOT.png)
+
+![PCBA 1](DOCS/pcba1.jpg)
+
+![PCBA 2](DOCS/pcba2.jpg)
+
+![PCBA 3](DOCS/pcba3.jpg)
+
+![PCBA 4](DOCS/pcba4.jpg)
+
+![PCBA 5](DOCS/pcba5.jpg)
+
+![PCBA 6](DOCS/pcba6.jpg)
+
+![PCBA 7](DOCS/pcba7.jpg)
+
+![PCBA 8](DOCS/pcba8.jpg)

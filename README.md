@@ -9,7 +9,7 @@ An ESP32-P4 based Retro Game console.
   - **ESP32-P4** (Waveshare WT0132P4-A1-N16R32) — dual-core 32-bit RISC-V HP @ 400 MHz + single-core LP @ 40 MHz; 16 MB NOR flash, 32 MB PSRAM, 768 KB HP L2MEM, 32 KB LP SRAM; JPEG/ISP/PPA, H.264 encoder, MIPI-DSI/CSI, USB 2.0 HS.
   - **ESP32-WROOM-32** — dual-core Xtensa LX6 @ 240 MHz, 520 KB SRAM, 4 MB flash; 802.11 b/g/n Wi-Fi and Bluetooth Classic/BLE. Runs Bluetooth audio firmware: I2S audio in → Bluetooth audio out to a headset/speaker.
   - **Waveshare RP2350-Tiny** — dual-core Arm Cortex-M33 (or RISC-V Hazard3) @ 150 MHz, 520 KB SRAM (HDMI interface).
-- **Display:** 2.8" ILI9341 TFT, 18-pin connector (SPI).
+- **Display:** 2.8" ST7789V TFT, 18-pin connector (SPI).
 - **Video out:** HDMI via RP2350 and mini-HDMI connector.
 - **Audio:** I2S audio with NS4168 2.5 W class-D mono amplifier and switched 3.5 mm jack.
 - **Storage:** microSD (TF-01A) socket.

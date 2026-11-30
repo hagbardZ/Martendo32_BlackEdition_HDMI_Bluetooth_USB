@@ -15,7 +15,7 @@ An ESP32-P4 based Retro Game console for retro-go.
   - **Resolution:** 320 x 240.
   - **Panel:** IPS or TFT.
 - **Video out:** HDMI via RP2350 and mini-HDMI connector.
-- **Audio:** I2S audio with NS4168 2.5 W class-D mono amplifier and switched 3.5 mm jack.
+- **Audio:** I2S audio with NS4168 2.5 W class-D mono amplifier and switched 2.5 mm jack.
 - **Storage:** microSD (TF-01A) socket.
 - **USB host:** USB-A jack (J8) for plugging in a USB stick (mass storage device) to play MP3 files.
 - **Controls:** 2 optional analog thumbsticks (Adafruit 2765), 12 buttons, volume wheel, boot/reset/pair switches.

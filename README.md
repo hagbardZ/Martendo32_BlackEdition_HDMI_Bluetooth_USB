@@ -29,7 +29,7 @@ Martendo32 runs [retro-go](https://github.com/hagbardZ/retro-go), an optimized r
 
 ### Available emulators and apps
 
-- **Nintendo:** NES, SNES (slow), Gameboy, Gameboy Color, Game & Watch, Gameboy Advance
+- **Nintendo:** NES, SNES, Gameboy, Gameboy Color, Game & Watch, Gameboy Advance
 - **Sega:** SG-1000, Master System, Mega Drive / Genesis, Game Gear
 - **Coleco:** Colecovision
 - **NEC:** PC Engine

@@ -1,0 +1,192 @@
+(footprint "INPI20TATPRPGPB"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "IN-PI20TATPRPGPB-1")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "fe8d4a64-e47c-4bb2-8bb7-5e9bf59d9257")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+		)
+	)
+	(property "Value" "INPI20TATPRPGPB"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "46703900-b0b5-482c-b8cc-13f5bbc20554")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a32fec13-b4f1-4ed2-9ee3-11e9f656ffe1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "185fc64e-609a-459b-9f28-eadaba8b7016")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "95d9d6db-7790-45ce-994c-c0ddc23f79c5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(fp_line
+		(start 0.65 1.25)
+		(end 0.65 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e7c0b671-18e3-496a-96db-c30a33307652")
+	)
+	(fp_line
+		(start 0.65 1.35)
+		(end 0.65 1.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fa8f1727-f484-4be1-b107-6b3d2c950d79")
+	)
+	(fp_arc
+		(start 0.65 1.25)
+		(mid 0.7 1.3)
+		(end 0.65 1.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8d37f189-5986-48c8-8058-2575911b01f3")
+	)
+	(fp_arc
+		(start 0.65 1.35)
+		(mid 0.6 1.3)
+		(end 0.65 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7cb7ef88-12f9-4fec-a97c-6729fdd68235")
+	)
+	(fp_line
+		(start -1 -1)
+		(end 1 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ac9c7cf6-21fb-49c9-8d5e-143cabe6ec51")
+	)
+	(fp_line
+		(start -1 1)
+		(end -1 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "64777736-d0e7-4323-9023-91312af9e8a0")
+	)
+	(fp_line
+		(start 1 -1)
+		(end 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9e38ad83-a4f1-48ff-8f08-6af87623496a")
+	)
+	(fp_line
+		(start 1 1)
+		(end -1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c80733ca-9c11-4709-b17e-92f3758fb71a")
+	)
+	(pad "1" smd rect
+		(at 0.65 0.6)
+		(size 0.8 0.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "dc717802-9734-4666-b3b1-71979d9b72c0")
+	)
+	(pad "2" smd rect
+		(at 0.65 -0.6)
+		(size 0.8 0.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "859eafc6-d212-4277-9f69-2de20fcd1e1c")
+	)
+	(pad "3" smd rect
+		(at -0.65 -0.6)
+		(size 0.8 0.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "738715c0-253f-4bfe-8ef3-6e7bdd3b2326")
+	)
+	(pad "4" smd rect
+		(at -0.65 0.6)
+		(size 0.8 0.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "ea840cd7-0371-4e1d-8795-7f2ed9b3c0d3")
+	)
+	(model "Y:/KiCAD/3D/LED_IN-PI20TAT.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

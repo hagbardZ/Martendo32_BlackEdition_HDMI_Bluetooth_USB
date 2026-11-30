@@ -1,0 +1,10 @@
+(module BOHRUNG-1.1 (layer F.Cu) (tedit 0)
+  (fp_text reference C+1 (at -1.2192 -1.4986) (layer F.SilkS)
+    (effects (font (size 1.2065 1.2065) (thickness 0.1016)) (justify left bottom))
+  )
+  (fp_text value "" (at 0 0) (layer F.SilkS) hide
+    (effects (font (size 1.27 1.27) (thickness 0.15)))
+  )
+  (pad P$1 thru_hole circle (at -0.002946 0.003625) (size 2.54 2.54) (drill 1.1) (layers *.Cu *.Mask)
+    (solder_mask_margin 0.1016))
+)

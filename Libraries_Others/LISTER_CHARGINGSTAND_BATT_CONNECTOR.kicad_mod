@@ -1,0 +1,21 @@
+(module LISTER_CHARGINGSTAND_BATT_CONNECTOR (layer F.Cu) (tedit 5E85A392)
+  (fp_text reference OUT- (at 0 0) (layer F.SilkS) hide
+    (effects (font (size 1.27 1.27) (thickness 0.15)))
+  )
+  (fp_text value LISTER_CHARGINGSTAND_BATT_CONNECTOR (at 0 0) (layer F.SilkS) hide
+    (effects (font (size 1.27 1.27) (thickness 0.15)))
+  )
+  (fp_line (start -3.8 -0.4) (end 3.8 -0.4) (layer F.SilkS) (width 0.1))
+  (fp_line (start 3.8 -0.4) (end 3.8 0.4) (layer F.SilkS) (width 0.1))
+  (fp_line (start 3.8 0.4) (end -3.8 0.4) (layer F.SilkS) (width 0.1))
+  (fp_line (start -3.8 0.4) (end -3.8 -0.4) (layer F.SilkS) (width 0.1))
+  (pad P$1 thru_hole circle (at -2.54 0) (size 2.4 2.4) (drill 1.6) (layers *.Cu *.Mask)
+    (solder_mask_margin 0.1016))
+  (pad P$2 thru_hole circle (at 2.54 0) (size 2.4 2.4) (drill 1.6) (layers *.Cu *.Mask)
+    (solder_mask_margin 0.1016))
+  (model "//ad.moser-ex/dfs/POOL/Entw/EE_97240/KiCAD/3D/Lister_charging stand_connector.stp"
+    (offset (xyz -3.2 0.4 13.75))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 -90 0))
+  )
+)

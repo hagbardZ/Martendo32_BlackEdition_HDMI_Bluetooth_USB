@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ESP32P4Gap-easyedapro") (type "KiCad") (uri "${KIPRJMOD}/Libraries/ESP32P4Gap-easyedapro.kicad_sym") (options "") (descr "EasyEDA Pro import (ESP32-P4 board)"))
+	(lib (name "Bravura_2.0_11-eagle-import") (type "KiCad") (uri "${KIPRJMOD}/Libraries/USB-C_BatteryPack-eagle-import.kicad_sym") (options "") (descr "Eagle import symbols"))
+	(lib (name "lib") (type "KiCad") (uri "${KIPRJMOD}/Libraries/lib.kicad_sym") (options "") (descr "Merged project symbols"))
+	(lib (name "685119136923") (type "KiCad") (uri "${KIPRJMOD}/Libraries/WE_HDMI_mini_685119136923/685119136923.kicad_sym") (options "") (descr "Wuerth HDMI mini 685119136923"))
+	(lib (name "Rp2350Tiny") (type "KiCad") (uri "${KIPRJMOD}/Libraries/WaveShare_RP2350/symbols/RP2350_Tiny.kicad_sym") (options "") (descr "Waveshare RP2350 Tiny"))
+	(lib (name "ESP32-P4_MODULE") (type "KiCad") (uri "${KIPRJMOD}/Libraries/Waveshare_Kicad_files_ESP32-P4_MODULE/ESP32-P4_MODULE.kicad_sym") (options "") (descr "Waveshare ESP32-P4 module"))
+	(lib (name "ABM8-12.000MHZ-B2-T") (type "KiCad") (uri "${KIPRJMOD}/Libraries/ABM8-12.000MHZ-B2-T/ABM8-12.000MHZ-B2-T.kicad_sym") (options "") (descr "Abracon ABM8 12 MHz crystal"))
+)

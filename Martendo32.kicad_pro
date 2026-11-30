@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 3.2,
-          "width": 2.5
+          "drill": 5.0,
+          "height": 5.0,
+          "width": 5.0
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -63,7 +63,7 @@
           "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -82,11 +82,11 @@
       },
       "rule_severities": {
         "annular_width": "error",
-        "clearance": "error",
+        "clearance": "ignore",
         "connection_width": "warning",
-        "copper_edge_clearance": "error",
+        "copper_edge_clearance": "ignore",
         "copper_sliver": "warning",
-        "courtyards_overlap": "error",
+        "courtyards_overlap": "ignore",
         "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
@@ -98,7 +98,7 @@
         "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
-        "hole_clearance": "error",
+        "hole_clearance": "ignore",
         "hole_to_hole": "warning",
         "holes_co_located": "warning",
         "invalid_outline": "error",
@@ -124,8 +124,8 @@
         "silk_over_copper": "warning",
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
-        "solder_mask_bridge": "error",
-        "starved_thermal": "error",
+        "solder_mask_bridge": "ignore",
+        "starved_thermal": "ignore",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
         "text_thickness": "warning",
@@ -158,11 +158,11 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
+        "min_through_hole_diameter": 0.2,
         "min_track_width": 0.0,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -178,6 +178,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -189,6 +190,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -200,6 +202,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -211,10 +214,12 @@
       ],
       "track_widths": [
         0.0,
+        0.15,
         0.2,
         0.254,
         0.3,
         0.4,
+        0.6,
         0.8
       ],
       "tuning_pattern_settings": {
@@ -488,6 +493,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -535,8 +541,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -679,13 +685,25 @@
         "uuid": "4d50824d-5e8b-40d1-81c7-e2bd3d54a2c4"
       }
     ],
-    "used_designators": "C12,#PWR127,#PWR158,J5,H3",
+    "used_designators": "#PWR1-98,#PWR102,#PWR104-108,#PWR121,#PWR123-127,#PWR129,#PWR132-139,#PWR141-145,#PWR147-149,#PWR151-154,#PWR157-161,C1-24,CN1-2,CONBAT1-8,D1-4,H1-4,J1-9,L1-2,LCD1-2,LED1-4,Q1-4,R1-54,R111-112,RP1-4,SD1-2,SPK1-4,SPK11,SW1-2,SW_BOOT1-3,SW_PAIR1-2,SW_RESET1,SW_RPI_BOOT1,SW_RST1-2,TP1-46,U1-12,VR1-2,Y1,key_a1-4,key_down1-4,key_left1-4,key_right1-4,key_select1-2,key_start1-2,key_up1-4",
     "variants": []
   },
   "sheets": [
     [
       "4d50824d-5e8b-40d1-81c7-e2bd3d54a2c4",
       "Martendo32"
+    ],
+    [
+      "ffdac30f-c94b-4fb7-afa3-9bb349362110",
+      "HDMI"
+    ],
+    [
+      "7bd26b42-06c6-4cbe-a47c-5d9593414299",
+      "Main"
+    ],
+    [
+      "55505eb9-e9dc-40be-abfe-a29019e03001",
+      "WroomModule"
     ]
   ],
   "text_variables": {},

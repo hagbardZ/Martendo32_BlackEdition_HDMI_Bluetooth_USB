@@ -1,0 +1,151 @@
+(footprint "WL-SMCC_0402"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "WL-SMCC SMT Mono-color Chip LED Compact size 0402, SMT, 2pins 1x0.5x0.4mm(LXWXH)")
+	(property "Reference" "REF**"
+		(at 0 -0.7 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cf566f00-bb7c-4fae-a39a-d1165f9e8f74")
+		(effects
+			(font
+				(size 0.747776 0.747776)
+				(thickness 0.065024)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "WL-SMCC_0402"
+		(at 0 1.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "60248b19-1dd2-4eb2-ab43-a97f2b83f216")
+		(effects
+			(font
+				(size 0.747776 0.747776)
+				(thickness 0.065024)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "700f060e-0690-414e-b83e-64785026394d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "474abe0d-a005-4883-b746-b58d01d54c2e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -0.5 -0.25)
+		(end 0.5 -0.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "b6d0f542-cbc9-4334-bdc9-1112485a9552")
+	)
+	(fp_line
+		(start -0.5 0.25)
+		(end -0.5 -0.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "8a534384-bd6c-40d8-9f76-b36dfce2f3de")
+	)
+	(fp_line
+		(start 0.5 -0.25)
+		(end 0.5 0.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "2e738b33-bcc1-42de-b1fb-ee69d0fa36df")
+	)
+	(fp_line
+		(start 0.5 0.25)
+		(end -0.5 0.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "7b87d11a-d913-4418-8ede-771ae1b4975f")
+	)
+	(fp_text user "+"
+		(at 1.4 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8a9ea0b4-6368-4d4e-83b6-9c5b30a499d7")
+		(effects
+			(font
+				(size 0.560832 0.560832)
+				(thickness 0.048768)
+			)
+		)
+	)
+	(fp_text user "+"
+		(at 1.4 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d0b168b7-c32d-449b-ab50-bec4942d758d")
+		(effects
+			(font
+				(size 0.560832 0.560832)
+				(thickness 0.048768)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.55 0)
+		(size 0.6 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "ec7ae7b6-19fa-44b1-9093-d626a26f5215")
+	)
+	(pad "2" smd rect
+		(at 0.55 0)
+		(size 0.6 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.03)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "f2a374fc-df2a-411c-9dd5-69b78c90fed9")
+	)
+	(embedded_fonts no)
+	(model "//ad.moser-ex/dfs/POOL/Entw/EE_97240/KiCAD/3D/LED_0402_1005Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

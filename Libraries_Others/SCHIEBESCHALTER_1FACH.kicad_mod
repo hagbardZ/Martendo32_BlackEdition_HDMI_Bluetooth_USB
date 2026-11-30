@@ -1,0 +1,19 @@
+(module SCHIEBESCHALTER_1FACH (layer F.Cu) (tedit 61C04DAE)
+  (fp_text reference S1 (at 0 0) (layer F.SilkS) hide
+    (effects (font (size 1.27 1.27) (thickness 0.15)))
+  )
+  (fp_text value "dont show" (at 0 0) (layer F.SilkS) hide
+    (effects (font (size 1.27 1.27) (thickness 0.15)))
+  )
+  (fp_poly (pts (xy 2.3 4.1) (xy 10.5 4.1) (xy 10.5 -4.1) (xy 2.3 -4.1)) (layer F.Mask) (width 0))
+  (fp_poly (pts (xy 2.2 4.2) (xy 8.4 4.2) (xy 8.4 -4.2) (xy 2.2 -4.2)) (layer Dwgs.User) (width 0))
+  (pad P$1 smd rect (at -6.5 0) (size 8 8) (layers F.Cu F.Mask)
+    (solder_mask_margin 0.03))
+  (pad P$2 smd rect (at 9.43 0) (size 2 8) (layers F.Cu F.Mask)
+    (solder_mask_margin 0.03))
+  (model :WE648:Schiebeschalter_1Fach.step
+    (offset (xyz -9.75 -3.35 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
+)

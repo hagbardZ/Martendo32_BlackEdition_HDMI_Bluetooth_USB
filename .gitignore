@@ -1,0 +1,5 @@
+~*.lck
+.history/
+_restore_backup_*/
+Martendo32-unsaved-export-*.kicad_prl
+Martendo32_Backup_*.tar.gz

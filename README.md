@@ -10,6 +10,7 @@ An ESP32-P4 based Retro Game console.
   - **ESP32-WROOM-32** — dual-core Xtensa LX6 @ 240 MHz, 520 KB SRAM, 4 MB flash; 802.11 b/g/n Wi-Fi and Bluetooth Classic/BLE. Runs Bluetooth audio firmware: I2S audio in → Bluetooth audio out to a headset/speaker.
   - **Waveshare RP2350-Tiny** — dual-core Arm Cortex-M33 (or RISC-V Hazard3) @ 150 MHz, 520 KB SRAM (HDMI interface).
 - **Display:** 2.8" ST7789V, 18-pin connector (SPI).
+  - **Manufacturer:** UICPAL.
   - **Connection:** FPC or welding.
   - **Resolution:** 320 x 240.
   - **Panel:** IPS or TFT.
@@ -17,7 +18,7 @@ An ESP32-P4 based Retro Game console.
 - **Audio:** I2S audio with NS4168 2.5 W class-D mono amplifier and switched 3.5 mm jack.
 - **Storage:** microSD (TF-01A) socket.
 - **USB host:** USB-A jack (J8) for plugging in a USB stick (mass storage device) to play MP3 files.
-- **Controls:** 2 analog thumbsticks (Adafruit 2765), 12 buttons, volume wheel, boot/reset/pair switches.
+- **Controls:** 2 optional analog thumbsticks (Adafruit 2765), 12 buttons, volume wheel, boot/reset/pair switches.
 - **Power:** USB-C input, TP4056 Li-ion charger, TPS61040 boost, AP2112K-3.3 LDO, battery connector.
 - **PCB:** 2 copper layers; 52 BOM line items / 141 components (production BOM).
 - **3D printing:** printable files are in [`3D_Files/`](3D_Files/).

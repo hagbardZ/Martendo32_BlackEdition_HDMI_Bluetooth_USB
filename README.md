@@ -25,7 +25,7 @@ An ESP32-P4 based Retro Game console for retro-go.
 
 ## Retro-Go
 
-Martendo32 runs [retro-go](https://github.com/hagbardZ/retro-go), an optimized retro-gaming firmware for ESP32-based devices with a launcher, save states, cover art, Wi-Fi file manager, and more.
+Martendo32 runs [retro-go](https://github.com/hagbardZ/retro-go), an optimized retro-gaming firmware for ESP32-based devices with a launcher, save states, cover art, and more.
 
 ### Available emulators and apps
 

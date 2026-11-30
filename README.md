@@ -20,7 +20,7 @@ An ESP32-P4 based Retro Game console for retro-go.
 - **USB host:** USB-A jack (J8) for plugging in a USB stick (mass storage device) to play MP3 files.
 - **Controls:** 2 optional analog thumbsticks (Adafruit 2765), 12 buttons, volume wheel, boot/reset/pair switches.
 - **Power:** USB-C input, TP4056 Li-ion charger, TPS61040 boost, AP2112K-3.3 LDO, battery connector.
-- **PCB:** 2 copper layers; 52 BOM line items / 141 components (production BOM).
+- **PCB:** 2 copper layers; 1.2mm thick, 141 components (production BOM).
 - **3D printing:** printable files are in [`3D_Files/`](3D_Files/).
 
 ## Retro-Go

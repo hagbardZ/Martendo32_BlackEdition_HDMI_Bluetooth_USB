@@ -23,6 +23,19 @@ An ESP32-P4 based Retro Game console for retro-go.
 - **PCB:** 2 copper layers; 52 BOM line items / 141 components (production BOM).
 - **3D printing:** printable files are in [`3D_Files/`](3D_Files/).
 
+## Retro-Go
+
+Martendo32 runs [retro-go](https://github.com/hagbardZ/retro-go), an optimized retro-gaming firmware for ESP32-based devices with a launcher, save states, cover art, Wi-Fi file manager, and more.
+
+### Available emulators and apps
+
+- **Nintendo:** NES, SNES (slow), Gameboy, Gameboy Color, Game & Watch, Gameboy Advance
+- **Sega:** SG-1000, Master System, Mega Drive / Genesis, Game Gear
+- **Coleco:** Colecovision
+- **NEC:** PC Engine
+- **Atari:** Lynx, Atari 2600
+- **Others:** DOOM (including mods), Commodore 64, Commodore Amiga, Duke Nukem 3D, Quake, MSX, Tomb Raider, Super Mario 64, Outrun, Classicube, Open Tyrian, Playstation, Mario Kart 64, Quake 2, MP3 Player, Celeste
+
 ## License
 
 Licensed under the GNU General Public License v3.0 (GPL-3.0). See [LICENSE](LICENSE).

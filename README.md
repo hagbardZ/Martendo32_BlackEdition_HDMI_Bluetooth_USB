@@ -17,7 +17,7 @@ An ESP32-P4 based Retro Game console for retro-go.
 - **Video out:** HDMI via RP2350 and mini-HDMI connector.
 - **Audio:** I2S audio with NS4168 2.5 W class-D mono amplifier and switched 2.5 mm jack.
 - **Storage:** microSD (TF-01A) socket.
-- **USB host:** USB-A jack (J8) for plugging in a USB stick (mass storage device) to play MP3 files.
+- **USB host:** USB-A jack (J8) for plugging in a USB stick (mass storage device) to play MP3 files. Also supports a USB hub and up to two USB gamepads / joysticks.
 - **Controls:** 2 optional analog thumbsticks (Adafruit 2765), 12 buttons, volume wheel, boot/reset/pair switches.
 - **Power:** USB-C input, TP4056 Li-ion charger, TPS61040 boost, AP2112K-3.3 LDO, battery connector.
 - **PCB:** 2 copper layers; 1.2mm thick, 141 components (production BOM).
